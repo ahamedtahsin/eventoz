@@ -1,0 +1,2 @@
+# eventoz
+Event management
